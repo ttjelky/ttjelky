@@ -37,7 +37,7 @@ I also design and build websites for local businesses.
 
 Several AI participants with different personalities debate your question, a moderator turns the arguments into a decision and an AI Devil hunts for its weak spots. You get a verdict with pros, risks and a next step. A Django state machine runs the debate; 9 model providers, web search, attachments, a decision journal, UA/EN.
 
-**[🌐 Live](https://clarity-three-xi.vercel.app/)** · [Case study](https://ttjelky.github.io/portfolio/en/work/clarity/) · **My role:** idea, logo, all of the code and architecture, final design · 450+ backend tests
+**[🌐 Live](https://clarity-three-xi.vercel.app/)** · [Case study](https://ttjelky.github.io/portfolio/en/work/clarity/) · **My role:** idea, logo, all of the code and architecture, final design · 550+ backend tests
 
 `Django` `DRF` `React 19` `PostgreSQL` `Docker` `LLM APIs`
 
