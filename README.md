@@ -4,7 +4,7 @@
 
 **Full-stack developer & designer from Kremenchuk, Ukraine 🇺🇦**
 
-I take products from idea to launch: concept, logo and interface, architecture, most of the code — and I lead the team that builds it.
+I take products from idea to launch: concept, logo and interface, architecture and code, on my own or leading a team.
 I also design and build websites for local businesses.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ttjelky.github.io/portfolio/)
@@ -18,10 +18,12 @@ I also design and build websites for local businesses.
 
 ## Highlights
 
+- 🥇 **1st place out of 20 teams, Tech Youth Mentorship Program 2026** (Star for Life Ukraine) with **Clarity**
 - 🥉 **3rd place, All-Ukrainian Team Programming Tournament 2026** (Star for Life Ukraine, Junior Academy of Sciences of Ukraine) — 121 teams at the start; with **Vector** we made the top 4 and the final, where we built **Scalaris** in 5 days
-- 🧑‍✈️ Team lead on Vector, Scalaris and WorldLog
+- 🧑‍✈️ Team lead on Vector and Scalaris
 - 🎨 I design my own interfaces, logos and brand identity
 - 🏅 Prize winner in maths and English olympiads, year after year
+- 🛠️ Now building **Folio**, a to-do list in reverse ([case study](https://ttjelky.github.io/portfolio/en/work/folio/))
 
 ---
 
@@ -37,7 +39,7 @@ I also design and build websites for local businesses.
 
 Several AI participants with different personalities debate your question, a moderator turns the arguments into a decision and an AI Devil hunts for its weak spots. You get a verdict with pros, risks and a next step. A Django state machine runs the debate; 9 model providers, web search, attachments, a decision journal, UA/EN.
 
-**[🌐 Live](https://clarity-three-xi.vercel.app/)** · [Case study](https://ttjelky.github.io/portfolio/en/work/clarity/) · **My role:** idea, logo, all of the code and architecture, final design · 550+ backend tests
+**[🌐 Live](https://clarity-three-xi.vercel.app/)** (backend paused until January 1, 2027) · [Case study](https://ttjelky.github.io/portfolio/en/work/clarity/) · **My role:** idea, logo, all of the code and architecture, final design · 550+ backend tests
 
 `Django` `DRF` `React 19` `PostgreSQL` `Docker` `LLM APIs`
 
@@ -84,13 +86,16 @@ A mobile-first map of people nearby who are up for something right now: meetups,
 <tr>
 <td colspan="2" valign="top">
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ttjelky/Worldlog/main/screenshots/logo-white.png"/>
 <img src="https://raw.githubusercontent.com/ttjelky/Worldlog/main/frontend/public/worldlog-logo.png" width="160" alt="WorldLog logo"/>
+</picture>
 
-### [WorldLog — a passport for a Minecraft world](https://github.com/ttjelky/Worldlog) · *in development*
+### [WorldLog — a passport for a Minecraft world](https://github.com/ttjelky/Worldlog)
 
-A shared journal for a game world: players, locations with coordinates, tasks and projects, a timeline in eras, a linked wiki and a D3 relationship graph, 9 biome themes. Open source.
+A shared journal for a game world: locations with coordinates, an interactive map, tasks and projects, a timeline in eras, a wiki styled as a book and a D3 relationship graph, 8 biome themes. Open source, MIT.
 
-**My role:** idea, ~90% of the code, design and identity, leading one teammate (team DiJital)
+[Case study](https://ttjelky.github.io/portfolio/en/work/worldlog/) · **My role:** idea, frontend and backend development, design, logo and identity · 300 tests
 
 `Django` `DRF` `React 19` `MUI` `TanStack Query` `D3`
 
@@ -105,6 +110,8 @@ A shared journal for a game world: players, locations with coordinates, tasks an
 | [BRITVA — barbershop](https://ttjelky.github.io/barbershop-landing/) | [glaze — nail studio](https://ttjelky.github.io/nail-studio-landing/) |
 |:-:|:-:|
 | <img src="assets/Britva_screen.jpg" alt="BRITVA website"/> | <img src="assets/Glaze_screen.jpg" alt="glaze website"/> |
+| **[USUCHA — matcha bar](https://ttjelky.github.io/usucha/)** | **[Grafit — car detailing studio](https://ttjelky.github.io/car-detailing-landing/)** |
+| <img src="assets/Usucha_screen.jpg" alt="USUCHA website"/> | <img src="assets/Grafit_screen.jpg" alt="Grafit website"/> |
 
 Concepts designed and built from scratch, no frameworks. Need a site for your business? [Let's talk](https://t.me/ttjelky).
 
