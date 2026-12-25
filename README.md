@@ -81,7 +81,7 @@ Academic tournaments in any subject, individual or team: rounds, tasks, jury, a 
 
 ### WorldLog — a passport for a Minecraft world
 
-A shared journal for a game world: locations, an interactive map, tasks, a timeline in eras, a wiki styled as a book and a relationship graph. 8 biome themes, 300 tests, open source.
+A shared journal for a game world: locations, an interactive map, tasks, a timeline in eras, a wiki styled as a book and a relationship graph. 8 biome themes, 270+ tests, open source.
 
 **My role:** idea, frontend and backend development, design, logo and identity
 
